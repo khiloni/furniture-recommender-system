@@ -73,7 +73,7 @@ df["image_url"]    = df["primary_image"].fillna("")
 df["product_url"]  = "https://www.amazon.com/dp/" + df["asin"].astype(str)
 df["popularity"]   = df["rating"] * np.log1p(df["review_count"])
 df["price_tier"]   = df["price_num"].apply(
-    lambda p: "budget" if p < 50 else ("mid" if p < 200 else "premium")
+    lambda p: "budget" if p < 4000 else ("mid" if p < 15000 else "premium")
 )
 
 print(f"Loaded {len(df)} products.")
@@ -140,7 +140,7 @@ def product_dict(idx):
         "title":        str(row["title"]),
         "brand":        str(row.get("brand", "")),
         "price":        round(float(row["price_num"]), 2),
-        "price_display":f"${float(row['price_num']):.2f}",
+        "price_display":f"₹{float(row['price_num']):,.2f}",
         "rating":       round(float(row["rating"]), 1),
         "review_count": int(row["review_count"]),
         "category":     str(row["category"]),
