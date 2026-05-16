@@ -302,16 +302,3 @@ User opens browser → GET / → Flask renders index.html with popular products
 | **K-Nearest Neighbors** | `sklearn.neighbors.NearestNeighbors` | Find similar products in feature space |
 | **Min-Max Normalisation** | NumPy | Normalise popularity scores to [0, 1] |
 | **Association Rules (FBT)** | Custom logic | Cross-sell products from same category + price tier |
-
----
-
-## 👩‍💻 Author
-
-**Khiloni** — GLS University, Semester 6  
-Recommendation Systems Academic Project
-
----
-
-## 📝 License
-
-This project is for **academic/educational purposes only**. The dataset is sourced from publicly available Amazon product listings.
